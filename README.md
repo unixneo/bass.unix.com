@@ -19,16 +19,16 @@ My research focuses on AI alignment, cyber situational awareness, and multisenso
 
 ---
 
-## 2026 Publications & Preprints (Updated October 21, 2026)
+## 2026 Publications & Preprints (Updated November 12, 2026)
 
-- **Deterministic Blackboard Pipelines with Specialized LLM Knowledge Sources: A Generalizable Architecture for Intelligent Multi-Stage Reasoning** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26) — [ACM DOI](https://doi.org/10.1145/3816713.3818808)
-- **A Validation and Governance Framework for Multi-Agent LLM Scientific Software Development** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26) — [ACM DOI](https://doi.org/10.1145/3816713.3818807)
+- **Deterministic Blackboard Pipelines with Specialized LLM Knowledge Sources: A Generalizable Architecture for Intelligent Multi-Stage Reasoning** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26), Bangkok, Thailand — [ACM DOI](https://doi.org/10.1145/3816713.3818808)
+- **A Validation and Governance Framework for Multi-Agent LLM Scientific Software Development** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26), Bangkok, Thailand — [ACM DOI](https://doi.org/10.1145/3816713.3818807)
 - **When LLMs Pass Tests but Fail the Process: Lessons from Governing a Multi-Agent Software Development Project** (2026-08-22) — Journal of Systems and Software, Elsevier (In Practice) (under peer review) — [Preprint](https://doi.org/10.5281/zenodo.22057224)
 - **Blackboard SA: Operationalizing LLM Knowledge Source Specialization for Cyber Situational Awareness** (2026-03-01) — ACM DTRAP (under peer review) — [Preprint](https://doi.org/10.5281/zenodo.18824512)
-- **A Reference Implementation and Exploratory Evaluation of the MKMU Ethical AI Framework** (2026-03-21) — AI & Society, AI in Asia Collection (major revisions requested) — [Preprint](https://doi.org/10.5281/zenodo.19143912)
 
 ---
 
+- **A Reference Implementation and Exploratory Evaluation of the MKMU Ethical AI Framework** (2026-03-21) — [Preprint](https://doi.org/10.5281/zenodo.19143912)
 - **Digital Echopraxia** (2026-07-27) — [Preprint](https://doi.org/10.5281/zenodo.19159054)
 - **A Minimal Ethical AI Alignment Framework for Large Language Models Based on Metta, Karuna, Mudita and Upekkha** (2026-05-26) — [Preprint](https://doi.org/10.5281/zenodo.20437102)
 - **A Deterministic Blackboard Knowledge Source Engine for Protein Missense Variant Interpretation: A Controlled Experiment in LLM-Assisted Scientific Software Development** (2026-04-06) — [Preprint](https://doi.org/10.5281/zenodo.19438177)
