@@ -23,11 +23,11 @@ My research focuses on AI alignment, cyber situational awareness, and multisenso
 
 - **Deterministic Blackboard Pipelines with Specialized LLM Knowledge Sources: A Generalizable Architecture for Intelligent Multi-Stage Reasoning** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26), Bangkok, Thailand — [ACM DOI](https://doi.org/10.1145/3816713.3818808)
 - **A Validation and Governance Framework for Multi-Agent LLM Scientific Software Development** (2026-06-16) — Proceedings of the 14th International Conference on Advances in Information Technology (IAIT '26), Bangkok, Thailand — [ACM DOI](https://doi.org/10.1145/3816713.3818807)
-- **When LLMs Pass Tests but Fail the Process: Lessons from Governing a Multi-Agent Software Development Project** (2026-08-22) — Journal of Systems and Software, Elsevier (In Practice) (under peer review) — [Preprint](https://doi.org/10.5281/zenodo.22057224)
 - **Blackboard SA: Operationalizing LLM Knowledge Source Specialization for Cyber Situational Awareness** (2026-03-01) — ACM DTRAP (under peer review) — [Preprint](https://doi.org/10.5281/zenodo.18824512)
 
 ---
 
+- **When LLMs Pass Tests but Fail the Process: Lessons from Governing a Multi-Agent Software Development Project** (2026-08-22) — [Preprint](https://doi.org/10.5281/zenodo.22057224)
 - **A Reference Implementation and Exploratory Evaluation of the MKMU Ethical AI Framework** (2026-03-21) — [Preprint](https://doi.org/10.5281/zenodo.19143912)
 - **Digital Echopraxia** (2026-07-27) — [Preprint](https://doi.org/10.5281/zenodo.19159054)
 - **A Minimal Ethical AI Alignment Framework for Large Language Models Based on Metta, Karuna, Mudita and Upekkha** (2026-05-26) — [Preprint](https://doi.org/10.5281/zenodo.20437102)
@@ -45,6 +45,7 @@ My research focuses on AI alignment, cyber situational awareness, and multisenso
 
 ## Recent Projects (Zenodo Software)
 
+- **Orbiting Datacenters: Physics, Engineering and Lifecycle Economics** (2026-11-30) — [https://doi.org/10.5281/zenodo.24671892](https://doi.org/10.5281/zenodo.24671892)
 - **LLM Ruby Algorithm Error Benchmark** (2026-04-23) — [https://doi.org/10.5281/zenodo.19710252](https://doi.org/10.5281/zenodo.19710252)
 - **StellarPop: A Ruby on Rails Stellar Population Synthesis Pipeline** (2026-04-04) — [https://doi.org/10.5281/zenodo.19277970](https://doi.org/10.5281/zenodo.19277970)
 - **rh_math: A Pure-Ruby Gem for Bounded Benchmark Math and Comparison in rh_llm_benchmark** (2026-04-09) — [https://doi.org/10.5281/zenodo.19481858](https://doi.org/10.5281/zenodo.19481858)
