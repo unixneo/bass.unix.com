@@ -45,7 +45,7 @@ My research focuses on AI alignment, cyber situational awareness, and multisenso
 
 ## Recent Projects (Zenodo Software)
 
-- **Orbiting Datacenters: Physics, Engineering and Lifecycle Economics** (2026-11-30) — [https://doi.org/10.5281/zenodo.24671892](https://doi.org/10.5281/zenodo.24671892)
+- **Orbiting Datacenters: Physics, Engineering and Lifecycle Economics** (2026-11-30) — GitHub research software project; latest version [v0.15](https://doi.org/10.5281/zenodo.24687941), all versions [10.5281/zenodo.24671891](https://doi.org/10.5281/zenodo.24671891)
 - **LLM Ruby Algorithm Error Benchmark** (2026-04-23) — [https://doi.org/10.5281/zenodo.19710252](https://doi.org/10.5281/zenodo.19710252)
 - **StellarPop: A Ruby on Rails Stellar Population Synthesis Pipeline** (2026-04-04) — [https://doi.org/10.5281/zenodo.19277970](https://doi.org/10.5281/zenodo.19277970)
 - **rh_math: A Pure-Ruby Gem for Bounded Benchmark Math and Comparison in rh_llm_benchmark** (2026-04-09) — [https://doi.org/10.5281/zenodo.19481858](https://doi.org/10.5281/zenodo.19481858)
