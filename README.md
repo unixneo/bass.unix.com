@@ -9,7 +9,7 @@ ORCID: [0000-0001-9368-6838](https://orcid.org/0000-0001-9368-6838)
 
 ## Research Statement
 
-My research focuses on AI alignment, cyber situational awareness, and multisensor data fusion. The core thesis is that RLHF-trained LLMs are not a path to AGI; instead, LLMs are most useful as bounded Knowledge Sources within human-directed architectures, while RLWF better describes how biological intelligence actually develops. This is independent, non-affiliated, volunteer research conducted as charitable work.
+My research focuses on AI alignment, cyber situational awareness, and multisensor data fusion. The core thesis is that RLHF-trained LLMs are not a path to AGI; instead, LLMs are most useful as bounded Knowledge Sources within human-directed architectures, while RLWF better describes how biological intelligence actually develops. This is independent, non-affiliated volunteer research conducted as uncompensated charitable work.
 
 ---
 
@@ -45,7 +45,7 @@ My research focuses on AI alignment, cyber situational awareness, and multisenso
 
 ## Recent Projects (Zenodo Software)
 
-- **Orbiting Datacenters: Physics, Engineering and Lifecycle Economics** (2026-11-30) — GitHub research software project; latest version [v0.15](https://doi.org/10.5281/zenodo.24687941), all versions [10.5281/zenodo.24671891](https://doi.org/10.5281/zenodo.24671891)
+- **Orbiting Datacenters: Physics, Engineering and Lifecycle Economics** (2026-12-01) — GitHub research software project, [v0.1.7](https://github.com/unixneo/orbital_datacenters/releases/tag/v0.1.7); Zenodo all-versions DOI [10.5281/zenodo.24671891](https://doi.org/10.5281/zenodo.24671891)
 - **LLM Ruby Algorithm Error Benchmark** (2026-04-23) — [https://doi.org/10.5281/zenodo.19710252](https://doi.org/10.5281/zenodo.19710252)
 - **StellarPop: A Ruby on Rails Stellar Population Synthesis Pipeline** (2026-04-04) — [https://doi.org/10.5281/zenodo.19277970](https://doi.org/10.5281/zenodo.19277970)
 - **rh_math: A Pure-Ruby Gem for Bounded Benchmark Math and Comparison in rh_llm_benchmark** (2026-04-09) — [https://doi.org/10.5281/zenodo.19481858](https://doi.org/10.5281/zenodo.19481858)
